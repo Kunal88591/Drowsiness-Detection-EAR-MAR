@@ -1,0 +1,15 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/*.csv
+screenshots/*.png
+videos/*.mp4
+videos/*.mov
+videos/*.mkv
+videos/*.avi
+videos/*.webm
+!videos/test_video_list.csv
+!logs/.gitkeep
+!screenshots/.gitkeep

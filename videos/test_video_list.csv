@@ -1,0 +1,16 @@
+clip_name,video_file,expected_blinks,expected_yawns,notes
+clip_01,clip_01.mp4,,,normal blinking baseline
+clip_02,clip_02.mp4,,,normal blinking baseline with subtle head motion
+clip_03,clip_03.mp4,,,deliberate yawn
+clip_04,clip_04.mp4,,,two deliberate blinks
+clip_05,clip_05.mp4,,,yawn with brief side angle
+clip_06,clip_06.mp4,,,dim lighting baseline
+clip_07,clip_07.mp4,,,glasses if available
+clip_08,clip_08.mp4,,,side-angle head turn
+clip_09,clip_09.mp4,,,fast blink sequence
+clip_10,clip_10.mp4,,,single yawn
+clip_11,clip_11.mp4,,,normal blinking under brighter light
+clip_12,clip_12.mp4,,,head turn and recovery
+clip_13,clip_13.mp4,,,glasses plus dimmer light if available
+clip_14,clip_14.mp4,,,long neutral baseline
+clip_15,clip_15.mp4,,,mixed blink and yawn sample
